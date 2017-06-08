@@ -1,1 +1,5 @@
-# UFC Betting Module
+## Add Events
+
+## Add Fights
+
+## Manage Bets
