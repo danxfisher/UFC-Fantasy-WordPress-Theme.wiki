@@ -8,7 +8,7 @@ If you've made it this far, you want to use my theme.  Cool.
 4. Click **Add New**
 5. Click **Upload Theme**
 6. Navigate to the ZIP file and upload it
-7. When prompted, click **Activate** to activated the newly uploaded theme
+7. When prompted, click **Activate** to activate the newly uploaded theme
 
 Done.  Everything else has been taken care of for you. 
 
